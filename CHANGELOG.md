@@ -2,7 +2,7 @@
 
 All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## Unreleased
 
 These changes affect the repo and the web build only. The Android app is unchanged.
 
@@ -15,10 +15,7 @@ These changes affect the repo and the web build only. The Android app is unchang
 - A test that checks all 420 questions are valid. It replaces Flutter's default counter test, which didn't match this app.
 - CI that runs `flutter analyze` and `flutter test` and checks links, plus a banner, a social preview, Dependabot for GitHub Actions and this changelog.
 
-## [1.0.1] - 2026-10-26
+## 1.0.1 - 2026-10-26
 
 ### Added
 - First public release: four learning zones with 420 questions, town building, Daily Bingo, streaks, avatars and offline play.
-
-[Unreleased]: https://github.com/ShazMoghaddam/world-builders/compare/v1.0.1...HEAD
-[1.0.1]: https://github.com/ShazMoghaddam/world-builders/releases/tag/v1.0.1
